@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 284" width="1000" height="284" role="img" aria-label="Identity Module and System Core">
+  <defs>
+    <linearGradient id="id-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081018"/>
+      <stop offset="100%" stop-color="#0b192c"/>
+    </linearGradient>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1e33" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#08121e" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+  </style>
+
+  <!-- Outer Container -->
+  <rect x="2" y="2" width="996" height="280" rx="12" fill="url(#id-bg)" stroke="#16364d" stroke-width="1.5"/>
+
+  <!-- Left Panel: OPERATOR.PROFILE -->
+  <rect x="18" y="18" width="600" height="248" rx="9" fill="url(#card-bg)" stroke="#16364d" stroke-width="1.2"/>
+  <rect x="18" y="18" width="600" height="3" rx="1.5" fill="url(#accent-bar)"/>
+
+  <text x="36" y="46" class="mono" font-size="12" font-weight="700" fill="#38bdf8" letter-spacing="1.6">// OPERATOR.PROFILE</text>
+  <text x="600" y="46" text-anchor="end" class="mono" font-size="11" fill="#64748b">ID: MINTEEQ-AHMED</text>
+  <line x1="36" y1="58" x2="600" y2="58" stroke="#16364d" stroke-width="1"/>
+
+  <text x="36" y="82" class="sans" font-size="13.5" fill="#cbd5e1">Computer Science builder focused on <tspan fill="#67e8f9" font-weight="600">AI Agent Security</tspan>, <tspan fill="#67e8f9" font-weight="600">MCP Infrastructure</tspan>,</text>
+  <text x="36" y="102" class="sans" font-size="13.5" fill="#cbd5e1">Data Science, and Intelligent Automation. Engineering ultra-low-token gateways,</text>
+  <text x="36" y="122" class="sans" font-size="13.5" fill="#cbd5e1">runtime AST security firewalls, and local-first multimodal recall pipelines.</text>
+
+  <!-- Key-Value Telemetry Rows -->
+  <g class="mono" font-size="12">
+    <text x="36" y="154" fill="#38bdf8" font-weight="600">&gt; BUILDING</text>
+    <text x="148" y="154" fill="#e2e8f0">Codemode  •  MCP-Shield  •  ContextOS  •  SpecGuard AI</text>
+
+    <text x="36" y="180" fill="#38bdf8" font-weight="600">&gt; FOCUS</text>
+    <text x="148" y="180" fill="#cbd5e1">Code Mode MCP, Agent Guardrails, Autonomous CI Loops</text>
+
+    <text x="36" y="206" fill="#38bdf8" font-weight="600">&gt; CORE</text>
+    <text x="148" y="206" fill="#cbd5e1">TypeScript / Node.js 24 VM, Python AST, Gemini Vision</text>
+
+    <text x="36" y="232" fill="#38bdf8" font-weight="600">&gt; ASK ME</text>
+    <text x="148" y="232" fill="#94a3b8">MCP token compression, tool poisoning &amp; stdio firewalls</text>
+  </g>
+
+  <!-- Status Footer inside Left Panel -->
+  <circle cx="42" cy="252" r="3.5" fill="#06b6d4" class="pulse"/>
+  <text x="54" y="256" class="mono" font-size="10.5" fill="#64748b" letter-spacing="1.2">SIGNAL ACTIVE // OPEN TO AI SECURITY &amp; MCP COLLABORATIONS</text>
+
+  <!-- Right Panel: SYSTEM.CORE -->
+  <rect x="634" y="18" width="348" height="248" rx="9" fill="url(#card-bg)" stroke="#16364d" stroke-width="1.2"/>
+  <rect x="634" y="18" width="348" height="3" rx="1.5" fill="url(#accent-bar)"/>
+
+  <text x="652" y="46" class="mono" font-size="12" font-weight="700" fill="#38bdf8" letter-spacing="1.6">// SYSTEM.CORE</text>
+  <text x="964" y="46" text-anchor="end" class="mono" font-size="11" fill="#06b6d4">NOMINAL</text>
+  <line x1="652" y1="58" x2="964" y2="58" stroke="#16364d" stroke-width="1"/>
+
+  <!-- 2x2 Metric Grid -->
+  <!-- Card 1 -->
+  <rect x="652" y="72" width="148" height="82" rx="7" fill="#081018" stroke="#16364d" stroke-width="1"/>
+  <text x="666" y="94" class="mono" font-size="10" fill="#64748b" letter-spacing="1">MCP COMPRESSION</text>
+  <text x="666" y="124" class="mono" font-size="24" font-weight="700" fill="#67e8f9">99.72%</text>
+  <text x="666" y="144" class="mono" font-size="10" fill="#94a3b8">76.8k → 218 tokens</text>
+
+  <!-- Card 2 -->
+  <rect x="816" y="72" width="148" height="82" rx="7" fill="#081018" stroke="#16364d" stroke-width="1"/>
+  <text x="830" y="94" class="mono" font-size="10" fill="#64748b" letter-spacing="1">SECURITY SCAN</text>
+  <text x="830" y="124" class="mono" font-size="24" font-weight="700" fill="#38bdf8">&lt; 1.0s</text>
+  <text x="830" y="144" class="mono" font-size="10" fill="#94a3b8">AST + SARIF v2.1</text>
+
+  <!-- Card 3 -->
+  <rect x="652" y="168" width="148" height="82" rx="7" fill="#081018" stroke="#16364d" stroke-width="1"/>
+  <text x="666" y="190" class="mono" font-size="10" fill="#64748b" letter-spacing="1">AUTONOMOUS CI</text>
+  <text x="666" y="220" class="mono" font-size="24" font-weight="700" fill="#38bdf8">24H</text>
+  <text x="666" y="240" class="mono" font-size="10" fill="#94a3b8">Jules triage + merge</text>
+
+  <!-- Card 4 -->
+  <rect x="816" y="168" width="148" height="82" rx="7" fill="#081018" stroke="#16364d" stroke-width="1"/>
+  <text x="830" y="190" class="mono" font-size="10" fill="#64748b" letter-spacing="1">PRIVACY ENGINE</text>
+  <text x="830" y="220" class="mono" font-size="22" font-weight="700" fill="#67e8f9">LOCAL</text>
+  <text x="830" y="240" class="mono" font-size="10" fill="#94a3b8">Zero-leak key mask</text>
+</svg>

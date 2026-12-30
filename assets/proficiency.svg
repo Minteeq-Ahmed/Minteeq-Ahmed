@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 256" width="1000" height="256" role="img" aria-label="Proficiency Scan">
+  <defs>
+    <linearGradient id="prof-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081018"/>
+      <stop offset="100%" stop-color="#0b192c"/>
+    </linearGradient>
+    <linearGradient id="bar-fill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="60%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="bar-fill-alt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="65%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="2" y="2" width="996" height="252" rx="12" fill="url(#prof-bg)" stroke="#16364d" stroke-width="1.5"/>
+
+  <!-- Header Strip -->
+  <text x="28" y="34" class="mono" font-size="12" font-weight="700" fill="#38bdf8" letter-spacing="1.6">// DIAGNOSTIC :: SKILL MATRIX TELEMETRY</text>
+  <text x="972" y="34" text-anchor="end" class="mono" font-size="11" fill="#64748b" letter-spacing="1.2">CALIBRATION: OPTIMAL</text>
+  <line x1="28" y1="46" x2="972" y2="46" stroke="#16364d" stroke-width="1"/>
+
+  <!-- Center Divider -->
+  <line x1="500" y1="60" x2="500" y2="236" stroke="#16364d" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- LEFT COLUMN (x=28, bar width=444) -->
+  <!-- Skill 1 -->
+  <g transform="translate(28, 66)">
+    <text x="0" y="12" class="mono" font-size="12" font-weight="600" fill="#e2e8f0">MCP ARCHITECTURE &amp; GATEWAYS</text>
+    <text x="444" y="12" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#67e8f9">96%</text>
+    <rect x="0" y="22" width="444" height="10" rx="5" fill="#0d1e33" stroke="#16364d" stroke-width="1"/>
+    <rect x="1" y="23" width="424" height="8" rx="4" fill="url(#bar-fill)"/>
+    <text x="0" y="46" class="mono" font-size="10.5" fill="#94a3b8">Node.js 24 VM Sandbox  •  JSON-RPC 2.0  •  OpenAPI Compression</text>
+  </g>
+
+  <!-- Skill 2 -->
+  <g transform="translate(28, 128)">
+    <text x="0" y="12" class="mono" font-size="12" font-weight="600" fill="#e2e8f0">AI AGENT SECURITY &amp; AST ANALYSIS</text>
+    <text x="444" y="12" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#67e8f9">94%</text>
+    <rect x="0" y="22" width="444" height="10" rx="5" fill="#0d1e33" stroke="#16364d" stroke-width="1"/>
+    <rect x="1" y="23" width="415" height="8" rx="4" fill="url(#bar-fill)"/>
+    <text x="0" y="46" class="mono" font-size="10.5" fill="#94a3b8">Python AST Scanners  •  Stdio Firewalls  •  SARIF v2.1.0</text>
+  </g>
+
+  <!-- Skill 3 -->
+  <g transform="translate(28, 190)">
+    <text x="0" y="12" class="mono" font-size="12" font-weight="600" fill="#e2e8f0">TYPESCRIPT &amp; SYSTEMS AUTOMATION</text>
+    <text x="444" y="12" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#38bdf8">92%</text>
+    <rect x="0" y="22" width="444" height="10" rx="5" fill="#0d1e33" stroke="#16364d" stroke-width="1"/>
+    <rect x="1" y="23" width="406" height="8" rx="4" fill="url(#bar-fill-alt)"/>
+    <text x="0" y="46" class="mono" font-size="10.5" fill="#94a3b8">Agent Harnesses  •  Policy Guardrails  •  CLI Tooling</text>
+  </g>
+
+  <!-- RIGHT COLUMN (x=528, bar width=444) -->
+  <!-- Skill 4 -->
+  <g transform="translate(528, 66)">
+    <text x="0" y="12" class="mono" font-size="12" font-weight="600" fill="#e2e8f0">PYTHON &amp; MULTIMODAL AI PIPELINES</text>
+    <text x="444" y="12" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#67e8f9">93%</text>
+    <rect x="0" y="22" width="444" height="10" rx="5" fill="#0d1e33" stroke="#16364d" stroke-width="1"/>
+    <rect x="1" y="23" width="411" height="8" rx="4" fill="url(#bar-fill)"/>
+    <text x="0" y="46" class="mono" font-size="10.5" fill="#94a3b8">Gemini Vision  •  FastAPI  •  Streamlit  •  LLM Judge Pipelines</text>
+  </g>
+
+  <!-- Skill 5 -->
+  <g transform="translate(528, 128)">
+    <text x="0" y="12" class="mono" font-size="12" font-weight="600" fill="#e2e8f0">AUTONOMOUS CI &amp; DEVSECOPS</text>
+    <text x="444" y="12" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#38bdf8">90%</text>
+    <rect x="0" y="22" width="444" height="10" rx="5" fill="#0d1e33" stroke="#16364d" stroke-width="1"/>
+    <rect x="1" y="23" width="398" height="8" rx="4" fill="url(#bar-fill-alt)"/>
+    <text x="0" y="46" class="mono" font-size="10.5" fill="#94a3b8">GitHub Actions  •  Jules CI  •  Docker  •  Bash / PowerShell</text>
+  </g>
+
+  <!-- Skill 6 -->
+  <g transform="translate(528, 190)">
+    <text x="0" y="12" class="mono" font-size="12" font-weight="600" fill="#e2e8f0">DATA EXTRACTION &amp; MOBILE LABS</text>
+    <text x="444" y="12" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#38bdf8">86%</text>
+    <rect x="0" y="22" width="444" height="10" rx="5" fill="#0d1e33" stroke="#16364d" stroke-width="1"/>
+    <rect x="1" y="23" width="380" height="8" rx="4" fill="url(#bar-fill-alt)"/>
+    <text x="0" y="46" class="mono" font-size="10.5" fill="#94a3b8">Kotlin / Android SDK  •  Supabase  •  Vercel  •  Structured Parsing</text>
+  </g>
+</svg>
