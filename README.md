@@ -146,7 +146,7 @@
 ## &lt; DIAGNOSTICS.LIVE &gt;
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=minteeqahmed-png&show_icons=true&count_private=true&hide_border=true&bg_color=081018&title_color=38bdf8&icon_color=06b6d4&text_color=cbd5e1" height="175" alt="Minteeq's GitHub Stats" />
+  <img src="./assets/github-stats.svg" height="175" alt="Minteeq's GitHub Stats" />
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=minteeqahmed-png&layout=compact&hide_border=true&bg_color=081018&title_color=38bdf8&text_color=cbd5e1" height="175" alt="Top Languages" />
   <br/>
   <img src="https://streak-stats.demolab.com/?user=minteeqahmed-png&hide_border=true&background=081018&stroke=16364d&ring=38bdf8&fire=06b6d4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=38bdf8&dates=94a3b8&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
