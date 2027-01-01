@@ -149,9 +149,9 @@
   <img src="./assets/github-stats.svg" height="175" alt="Minteeq's GitHub Stats" />
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Minteeq-Ahmed&layout=compact&hide_border=true&bg_color=081018&title_color=38bdf8&text_color=cbd5e1" height="175" alt="Top Languages" />
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=Minteeq-Ahmed&hide_border=true&background=081018&stroke=16364d&ring=38bdf8&fire=06b6d4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=38bdf8&dates=94a3b8&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+  <img src="./assets/github-streak.svg" alt="GitHub Streak" />
   <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Minteeq-Ahmed&bg_color=081018&color=cbd5e1&line=38bdf8&point=67e8f9&area=true&area_color=0891b2&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
+  <img src="./assets/activity-graph.svg" width="100%" alt="Contribution Graph" />
 </div>
 
 <br/>

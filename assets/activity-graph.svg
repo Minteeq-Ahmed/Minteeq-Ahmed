@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" fill="none" role="img" aria-labelledby="actDesc">
+  <title id="actTitle">Contribution Activity</title>
+  <desc id="actDesc">Daily GitHub contributions for Minteeq Ahmed over the last 31 days (Dec 2, 2026 - Jan 1, 2027)</desc>
+  <defs>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" rx="6" width="959" height="319" fill="#081018" stroke="none"/>
+
+  <!-- Title -->
+  <text x="480.0" y="28" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-weight="600" font-size="16">Contribution Activity</text>
+
+  <!-- Axis Labels -->
+  <text x="24" y="158.0" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" transform="rotate(-90 24 158.0)">Contributions</text>
+  <text x="504.0" y="306" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12">Days</text>
+
+  <!-- Grid -->
+  <line x1="78" y1="264.00" x2="930" y2="264.00" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="66" y="268.00" text-anchor="end" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">0</text>
+  <line x1="78" y1="211.00" x2="930" y2="211.00" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="66" y="215.00" text-anchor="end" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">5</text>
+  <line x1="78" y1="158.00" x2="930" y2="158.00" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="66" y="162.00" text-anchor="end" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">10</text>
+  <line x1="78" y1="105.00" x2="930" y2="105.00" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="66" y="109.00" text-anchor="end" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">15</text>
+  <line x1="78" y1="52.00" x2="930" y2="52.00" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="66" y="56.00" text-anchor="end" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">20</text>
+  <line x1="78.00" y1="52" x2="78.00" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="78.00" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">2</text>
+  <line x1="106.40" y1="52" x2="106.40" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="106.40" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">3</text>
+  <line x1="134.80" y1="52" x2="134.80" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="134.80" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">4</text>
+  <line x1="163.20" y1="52" x2="163.20" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="163.20" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">5</text>
+  <line x1="191.60" y1="52" x2="191.60" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="191.60" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">6</text>
+  <line x1="220.00" y1="52" x2="220.00" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="220.00" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">7</text>
+  <line x1="248.40" y1="52" x2="248.40" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="248.40" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">8</text>
+  <line x1="276.80" y1="52" x2="276.80" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="276.80" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">9</text>
+  <line x1="305.20" y1="52" x2="305.20" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="305.20" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">10</text>
+  <line x1="333.60" y1="52" x2="333.60" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="333.60" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">11</text>
+  <line x1="362.00" y1="52" x2="362.00" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="362.00" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">12</text>
+  <line x1="390.40" y1="52" x2="390.40" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="390.40" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">13</text>
+  <line x1="418.80" y1="52" x2="418.80" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="418.80" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">14</text>
+  <line x1="447.20" y1="52" x2="447.20" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="447.20" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">15</text>
+  <line x1="475.60" y1="52" x2="475.60" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="475.60" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">16</text>
+  <line x1="504.00" y1="52" x2="504.00" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="504.00" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">17</text>
+  <line x1="532.40" y1="52" x2="532.40" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="532.40" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">18</text>
+  <line x1="560.80" y1="52" x2="560.80" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="560.80" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">19</text>
+  <line x1="589.20" y1="52" x2="589.20" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="589.20" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">20</text>
+  <line x1="617.60" y1="52" x2="617.60" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="617.60" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">21</text>
+  <line x1="646.00" y1="52" x2="646.00" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="646.00" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">22</text>
+  <line x1="674.40" y1="52" x2="674.40" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="674.40" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">23</text>
+  <line x1="702.80" y1="52" x2="702.80" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="702.80" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">24</text>
+  <line x1="731.20" y1="52" x2="731.20" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="731.20" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">25</text>
+  <line x1="759.60" y1="52" x2="759.60" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="759.60" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">26</text>
+  <line x1="788.00" y1="52" x2="788.00" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="788.00" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">27</text>
+  <line x1="816.40" y1="52" x2="816.40" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="816.40" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">28</text>
+  <line x1="844.80" y1="52" x2="844.80" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="844.80" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">29</text>
+  <line x1="873.20" y1="52" x2="873.20" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="873.20" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">30</text>
+  <line x1="901.60" y1="52" x2="901.60" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="901.60" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">31</text>
+  <line x1="930.00" y1="52" x2="930.00" y2="264" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="930.00" y="282" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">1</text>
+
+  <!-- Area & Line -->
+  <path d="M 78.00 189.80 C 82.73 188.03, 96.93 184.50, 106.40 179.20 C 115.87 173.90, 125.33 156.23, 134.80 158.00 C 144.27 159.77, 153.73 189.80, 163.20 189.80 C 172.67 189.80, 182.13 150.93, 191.60 158.00 C 201.07 165.07, 210.53 230.43, 220.00 232.20 C 229.47 233.97, 238.93 166.83, 248.40 168.60 C 257.87 170.37, 267.33 233.97, 276.80 242.80 C 286.27 251.63, 295.73 233.97, 305.20 221.60 C 314.67 209.23, 324.13 173.90, 333.60 168.60 C 343.07 163.30, 352.53 177.43, 362.00 189.80 C 371.47 202.17, 380.93 246.33, 390.40 242.80 C 399.87 239.27, 409.33 168.60, 418.80 168.60 C 428.27 168.60, 437.73 244.57, 447.20 242.80 C 456.67 241.03, 466.13 159.77, 475.60 158.00 C 485.07 156.23, 494.53 228.67, 504.00 232.20 C 513.47 235.73, 522.93 179.20, 532.40 179.20 C 541.87 179.20, 551.33 228.67, 560.80 232.20 C 570.27 235.73, 579.73 211.00, 589.20 200.40 C 598.67 189.80, 608.13 175.67, 617.60 168.60 C 627.07 161.53, 636.53 152.70, 646.00 158.00 C 655.47 163.30, 664.93 189.80, 674.40 200.40 C 683.87 211.00, 693.33 216.30, 702.80 221.60 C 712.27 226.90, 721.73 241.03, 731.20 232.20 C 740.67 223.37, 750.13 195.10, 759.60 168.60 C 769.07 142.10, 778.53 74.97, 788.00 73.20 C 797.47 71.43, 806.93 156.23, 816.40 158.00 C 825.87 159.77, 835.33 85.57, 844.80 83.80 C 854.27 82.03, 863.73 135.03, 873.20 147.40 C 882.67 159.77, 892.13 150.93, 901.60 158.00 C 911.07 165.07, 925.27 184.50, 930.00 189.80 L 930.00 264.00 L 78.00 264.00 Z" fill="url(#areaGrad)"/>
+  <path d="M 78.00 189.80 C 82.73 188.03, 96.93 184.50, 106.40 179.20 C 115.87 173.90, 125.33 156.23, 134.80 158.00 C 144.27 159.77, 153.73 189.80, 163.20 189.80 C 172.67 189.80, 182.13 150.93, 191.60 158.00 C 201.07 165.07, 210.53 230.43, 220.00 232.20 C 229.47 233.97, 238.93 166.83, 248.40 168.60 C 257.87 170.37, 267.33 233.97, 276.80 242.80 C 286.27 251.63, 295.73 233.97, 305.20 221.60 C 314.67 209.23, 324.13 173.90, 333.60 168.60 C 343.07 163.30, 352.53 177.43, 362.00 189.80 C 371.47 202.17, 380.93 246.33, 390.40 242.80 C 399.87 239.27, 409.33 168.60, 418.80 168.60 C 428.27 168.60, 437.73 244.57, 447.20 242.80 C 456.67 241.03, 466.13 159.77, 475.60 158.00 C 485.07 156.23, 494.53 228.67, 504.00 232.20 C 513.47 235.73, 522.93 179.20, 532.40 179.20 C 541.87 179.20, 551.33 228.67, 560.80 232.20 C 570.27 235.73, 579.73 211.00, 589.20 200.40 C 598.67 189.80, 608.13 175.67, 617.60 168.60 C 627.07 161.53, 636.53 152.70, 646.00 158.00 C 655.47 163.30, 664.93 189.80, 674.40 200.40 C 683.87 211.00, 693.33 216.30, 702.80 221.60 C 712.27 226.90, 721.73 241.03, 731.20 232.20 C 740.67 223.37, 750.13 195.10, 759.60 168.60 C 769.07 142.10, 778.53 74.97, 788.00 73.20 C 797.47 71.43, 806.93 156.23, 816.40 158.00 C 825.87 159.77, 835.33 85.57, 844.80 83.80 C 854.27 82.03, 863.73 135.03, 873.20 147.40 C 882.67 159.77, 892.13 150.93, 901.60 158.00 C 911.07 165.07, 925.27 184.50, 930.00 189.80" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Points -->
+  <circle cx="78.00" cy="189.80" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>7 contributions</title></circle>
+  <circle cx="106.40" cy="179.20" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>8 contributions</title></circle>
+  <circle cx="134.80" cy="158.00" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>10 contributions</title></circle>
+  <circle cx="163.20" cy="189.80" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>7 contributions</title></circle>
+  <circle cx="191.60" cy="158.00" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>10 contributions</title></circle>
+  <circle cx="220.00" cy="232.20" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>3 contributions</title></circle>
+  <circle cx="248.40" cy="168.60" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>9 contributions</title></circle>
+  <circle cx="276.80" cy="242.80" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>2 contributions</title></circle>
+  <circle cx="305.20" cy="221.60" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>4 contributions</title></circle>
+  <circle cx="333.60" cy="168.60" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>9 contributions</title></circle>
+  <circle cx="362.00" cy="189.80" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>7 contributions</title></circle>
+  <circle cx="390.40" cy="242.80" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>2 contributions</title></circle>
+  <circle cx="418.80" cy="168.60" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>9 contributions</title></circle>
+  <circle cx="447.20" cy="242.80" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>2 contributions</title></circle>
+  <circle cx="475.60" cy="158.00" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>10 contributions</title></circle>
+  <circle cx="504.00" cy="232.20" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>3 contributions</title></circle>
+  <circle cx="532.40" cy="179.20" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>8 contributions</title></circle>
+  <circle cx="560.80" cy="232.20" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>3 contributions</title></circle>
+  <circle cx="589.20" cy="200.40" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>6 contributions</title></circle>
+  <circle cx="617.60" cy="168.60" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>9 contributions</title></circle>
+  <circle cx="646.00" cy="158.00" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>10 contributions</title></circle>
+  <circle cx="674.40" cy="200.40" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>6 contributions</title></circle>
+  <circle cx="702.80" cy="221.60" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>4 contributions</title></circle>
+  <circle cx="731.20" cy="232.20" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>3 contributions</title></circle>
+  <circle cx="759.60" cy="168.60" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>9 contributions</title></circle>
+  <circle cx="788.00" cy="73.20" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>18 contributions</title></circle>
+  <circle cx="816.40" cy="158.00" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>10 contributions</title></circle>
+  <circle cx="844.80" cy="83.80" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>17 contributions</title></circle>
+  <circle cx="873.20" cy="147.40" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>11 contributions</title></circle>
+  <circle cx="901.60" cy="158.00" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>10 contributions</title></circle>
+  <circle cx="930.00" cy="189.80" r="4" fill="#67e8f9" stroke="#081018" stroke-width="1.2"><title>7 contributions</title></circle>
+</svg>
