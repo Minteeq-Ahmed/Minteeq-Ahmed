@@ -40,6 +40,14 @@
         <li><b>Guardrails:</b> CIDR, DELETE, and IAM policies plus Jules CI auto-maintenance.</li>
       </ul>
       <a href="https://github.com/Minteeq-Ahmed/Codemode">[OPEN REPOSITORY →]</a>
+      <details>
+        <summary><code>▶ Quick Start (2-tool MCP server)</code></summary>
+
+```bash
+npm run demo
+node src/server.ts --preset github --dry-run
+```
+      </details>
     </td>
     <td width="50%" valign="top">
       <h4>🛡️ <a href="https://github.com/Minteeq-Ahmed/MCP-Shield-">MCP-Shield</a></h4>
@@ -49,6 +57,14 @@
         <li><b>Speed:</b> Full static &amp; live checks in <b>&lt; 1s</b> with SARIF v2.1.0 output.</li>
       </ul>
       <a href="https://github.com/Minteeq-Ahmed/MCP-Shield-">[OPEN REPOSITORY →]</a>
+      <details>
+        <summary><code>▶ Quick Start (&lt; 1s security scan)</code></summary>
+
+```bash
+python -m mcp_shield demo --html scorecard.html
+python -m mcp_shield scan ./mcp.json --fail-on-high
+```
+      </details>
     </td>
   </tr>
   <tr>
@@ -111,6 +127,15 @@
 
 <br/>
 
+<!-- MODULE 2B: ARCHITECTURE MAP -->
+## &lt; ARCHITECTURE.MAP &gt;
+
+<div align="center">
+  <img src="./assets/architecture.svg" width="100%" alt="MCP Infrastructure and AI Agent Security Architecture" />
+</div>
+
+<br/>
+
 <!-- MODULE 3: PROFICIENCY SCAN -->
 ## &lt; PROFICIENCY.SCAN &gt;
 
@@ -152,6 +177,8 @@
   <img src="./assets/github-streak.svg" alt="GitHub Streak" />
   <br/>
   <img src="./assets/activity-graph.svg" width="100%" alt="Contribution Graph" />
+  <br/>
+  <img src="./assets/contribution-snake.svg" width="100%" alt="Contribution Snake Animation" />
 </div>
 
 <br/>
@@ -166,6 +193,21 @@
 | **Autonomous CI Loop** | GitHub Actions + Jules triage, PR promotion & **24h** auto-merge | [Codemode](https://github.com/Minteeq-Ahmed/Codemode) |
 | **Visual Recall & Redaction** | Local screenshot/PDF index + API key masking + Gemini Vision | [ContextOS](https://github.com/Minteeq-Ahmed/ContextOS) |
 | **Order Spec Auditing** | Cross-checks messages, PDFs & sheets via AMD GPU LLM judges | [SpecGuard AI](https://github.com/Minteeq-Ahmed/Specguard-ai) |
+
+<br/>
+
+<!-- MODULE 6B: SIGNAL LOG -->
+## &lt; SIGNAL.LOG &gt;
+
+<!-- SIGNAL_LOG:START -->
+| Date | System | Latest Signal |
+| :--- | :--- | :--- |
+| `2027-01-01` | [**my-portfolio-**](https://github.com/Minteeq-Ahmed/my-portfolio-) | [chore: update GitHub username from minteeqahmed-png to Minteeq-Ahmed](https://github.com/Minteeq-Ahmed/my-portfolio-/commit/22404c08a2cc03f7571f3793f79311ebe4c3eba4) |
+| `2027-01-01` | [**Specguard-ai**](https://github.com/Minteeq-Ahmed/Specguard-ai) | [chore: update GitHub username from minteeqahmed-png to Minteeq-Ahmed](https://github.com/Minteeq-Ahmed/Specguard-ai/commit/ce2223a8324e074afb8dabb4dda0e3ef31f301ba) |
+| `2027-01-01` | [**ContextOS**](https://github.com/Minteeq-Ahmed/ContextOS) | [chore: update GitHub username from minteeqahmed-png to Minteeq-Ahmed](https://github.com/Minteeq-Ahmed/ContextOS/commit/1d0f694e19c1282cf10105b1314dfd5a617d74f4) |
+| `2027-01-01` | [**Codemode**](https://github.com/Minteeq-Ahmed/Codemode) | [chore: update GitHub username from minteeqahmed-png to Minteeq-Ahmed](https://github.com/Minteeq-Ahmed/Codemode/commit/9da2b3f7c9ecfeb0c322bc70b39ac05e5bfe448d) |
+| `2026-11-18` | [**MCP-Shield-**](https://github.com/Minteeq-Ahmed/MCP-Shield-) | [build(deps): bump actions/checkout from 4 to 7 (#2)](https://github.com/Minteeq-Ahmed/MCP-Shield-/commit/7b9acc72f4ad73ae4412a2dac970a16656e333f0) |
+<!-- SIGNAL_LOG:END -->
 
 <br/>
 
