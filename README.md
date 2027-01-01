@@ -40,14 +40,8 @@
         <li><b>Guardrails:</b> CIDR, DELETE, and IAM policies plus Jules CI auto-maintenance.</li>
       </ul>
       <a href="https://github.com/Minteeq-Ahmed/Codemode">[OPEN REPOSITORY →]</a>
-      <details>
-        <summary><code>▶ Quick Start (2-tool MCP server)</code></summary>
-
-```bash
-npm run demo
-node src/server.ts --preset github --dry-run
-```
-      </details>
+      <details><summary><code>▶ Quick Start (2-tool MCP server)</code></summary><pre><code>npm run demo
+node src/server.ts --preset github --dry-run</code></pre></details>
     </td>
     <td width="50%" valign="top">
       <h4>🛡️ <a href="https://github.com/Minteeq-Ahmed/MCP-Shield-">MCP-Shield</a></h4>
@@ -57,14 +51,8 @@ node src/server.ts --preset github --dry-run
         <li><b>Speed:</b> Full static &amp; live checks in <b>&lt; 1s</b> with SARIF v2.1.0 output.</li>
       </ul>
       <a href="https://github.com/Minteeq-Ahmed/MCP-Shield-">[OPEN REPOSITORY →]</a>
-      <details>
-        <summary><code>▶ Quick Start (&lt; 1s security scan)</code></summary>
-
-```bash
-python -m mcp_shield demo --html scorecard.html
-python -m mcp_shield scan ./mcp.json --fail-on-high
-```
-      </details>
+      <details><summary><code>▶ Quick Start (&lt; 1s security scan)</code></summary><pre><code>python -m mcp_shield demo --html scorecard.html
+python -m mcp_shield scan ./mcp.json --fail-on-high</code></pre></details>
     </td>
   </tr>
   <tr>
