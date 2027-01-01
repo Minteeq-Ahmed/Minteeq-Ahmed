@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-0891b2?style=for-the-badge&labelColor=0b192c" alt="System Online" />
 <img src="https://img.shields.io/badge/MODE-AUTONOMOUS-0284c7?style=for-the-badge&labelColor=0b192c" alt="Autonomous Mode" />
 <img src="https://img.shields.io/badge/FOCUS-AI_SECURITY-0369a1?style=for-the-badge&labelColor=0b192c" alt="AI Security" />
-<img src="https://komarev.com/ghpvc/?username=minteeqahmed-png&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=Minteeq-Ahmed&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
@@ -33,78 +33,78 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/minteeqahmed-png/Codemode">Codemode</a></h4>
+      <h4>⚡ <a href="https://github.com/Minteeq-Ahmed/Codemode">Codemode</a></h4>
       <p>Turns massive OpenAPI v3 &amp; Swagger 2.0 specs into a 2-tool MCP server (<code>search</code> + <code>execute</code>) inside a Node.js 24 VM sandbox.</p>
       <ul>
         <li><b>Compression:</b> 500 endpoints cut from <b>76,863</b> to <b>218</b> tokens (<b>99.72%</b>).</li>
         <li><b>Guardrails:</b> CIDR, DELETE, and IAM policies plus Jules CI auto-maintenance.</li>
       </ul>
-      <a href="https://github.com/minteeqahmed-png/Codemode">[OPEN REPOSITORY →]</a>
+      <a href="https://github.com/Minteeq-Ahmed/Codemode">[OPEN REPOSITORY →]</a>
     </td>
     <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/minteeqahmed-png/MCP-Shield-">MCP-Shield</a></h4>
+      <h4>🛡️ <a href="https://github.com/Minteeq-Ahmed/MCP-Shield-">MCP-Shield</a></h4>
       <p>Zero-dependency Python AST security scanner, live JSON-RPC prober, auto-fixer, and runtime stdio firewall for MCP servers.</p>
       <ul>
         <li><b>Detects:</b> Tool poisoning, Base64/Trojan Source Unicode, secrets, rug-pulls.</li>
         <li><b>Speed:</b> Full static &amp; live checks in <b>&lt; 1s</b> with SARIF v2.1.0 output.</li>
       </ul>
-      <a href="https://github.com/minteeqahmed-png/MCP-Shield-">[OPEN REPOSITORY →]</a>
+      <a href="https://github.com/Minteeq-Ahmed/MCP-Shield-">[OPEN REPOSITORY →]</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧠 <a href="https://github.com/minteeqahmed-png/ContextOS">ContextOS</a></h4>
+      <h4>🧠 <a href="https://github.com/Minteeq-Ahmed/ContextOS">ContextOS</a></h4>
       <p>Local-first multimodal recall engine for screenshots and PDF pages powered by Gemini Vision indexing.</p>
       <ul>
         <li><b>Privacy:</b> Masks outbound API keys in text and images before retrieval.</li>
         <li><b>Workflow:</b> Reproducible local setup with grounded visual search.</li>
       </ul>
-      <a href="https://github.com/minteeqahmed-png/ContextOS">[OPEN REPOSITORY →]</a>
+      <a href="https://github.com/Minteeq-Ahmed/ContextOS">[OPEN REPOSITORY →]</a>
     </td>
     <td width="50%" valign="top">
-      <h4>🏭 <a href="https://github.com/minteeqahmed-png/Specguard-ai">SpecGuard AI</a></h4>
+      <h4>🏭 <a href="https://github.com/Minteeq-Ahmed/Specguard-ai">SpecGuard AI</a></h4>
       <p>Manufacturing order verification pipeline cross-checking customer messages, PDFs, and spreadsheets prior to production.</p>
       <ul>
         <li><b>Audit:</b> Flags conflicting quantities, sizes, colors, and materials.</li>
         <li><b>Stack:</b> Python, Streamlit, and AMD GPU-accelerated LLM judges.</li>
       </ul>
-      <a href="https://github.com/minteeqahmed-png/Specguard-ai">[OPEN REPOSITORY →]</a>
+      <a href="https://github.com/Minteeq-Ahmed/Specguard-ai">[OPEN REPOSITORY →]</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚙️ <a href="https://github.com/minteeqahmed-png/ECC">ECC — Agent Harness Optimizer</a></h4>
+      <h4>⚙️ <a href="https://github.com/Minteeq-Ahmed/ECC">ECC — Agent Harness Optimizer</a></h4>
       <p>Governance and performance harness with modular skills, persistent memory, and security guardrails for coding agents.</p>
       <ul>
         <li><b>Targets:</b> Claude Code, Codex, Opencode, and Cursor.</li>
       </ul>
-      <a href="https://github.com/minteeqahmed-png/ECC">[OPEN REPOSITORY →]</a>
+      <a href="https://github.com/Minteeq-Ahmed/ECC">[OPEN REPOSITORY →]</a>
     </td>
     <td width="50%" valign="top">
-      <h4>🔍 <a href="https://github.com/minteeqahmed-png/contract-scout">Contract Scout</a> &amp; <a href="https://github.com/minteeqahmed-png/ai-business-scout">AI Business Scout</a></h4>
+      <h4>🔍 <a href="https://github.com/Minteeq-Ahmed/contract-scout">Contract Scout</a> &amp; <a href="https://github.com/Minteeq-Ahmed/ai-business-scout">AI Business Scout</a></h4>
       <p>Automated document parsing and opportunity-scoring pipelines for contract discovery and business lead generation.</p>
       <ul>
         <li><b>Stack:</b> Python, TypeScript, structured extraction, batch reporting.</li>
       </ul>
-      <a href="https://github.com/minteeqahmed-png/contract-scout">[CONTRACT SCOUT →]</a> · <a href="https://github.com/minteeqahmed-png/ai-business-scout">[BUSINESS SCOUT →]</a>
+      <a href="https://github.com/Minteeq-Ahmed/contract-scout">[CONTRACT SCOUT →]</a> · <a href="https://github.com/Minteeq-Ahmed/ai-business-scout">[BUSINESS SCOUT →]</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>📧 <a href="https://github.com/minteeqahmed-png/Email-sender-and-leads-finder">Email Sender &amp; Leads Finder</a></h4>
+      <h4>📧 <a href="https://github.com/Minteeq-Ahmed/Email-sender-and-leads-finder">Email Sender &amp; Leads Finder</a></h4>
       <p>Lead extraction and batch SMTP dispatch workflow with dynamic templates and automated retry handling.</p>
       <ul>
         <li><b>Stack:</b> TypeScript, Web Scraping, SMTP Automation.</li>
       </ul>
-      <a href="https://github.com/minteeqahmed-png/Email-sender-and-leads-finder">[OPEN REPOSITORY →]</a>
+      <a href="https://github.com/Minteeq-Ahmed/Email-sender-and-leads-finder">[OPEN REPOSITORY →]</a>
     </td>
     <td width="50%" valign="top">
-      <h4>📱 <a href="https://github.com/minteeqahmed-png/Noise-Budget-your-phone-tracking-app-">Noise Budget</a>, <a href="https://github.com/minteeqahmed-png/Android-app_Tesat-1">Android Lab</a> &amp; <a href="https://github.com/minteeqahmed-png/my-portfolio-">Portfolio</a></h4>
+      <h4>📱 <a href="https://github.com/Minteeq-Ahmed/Noise-Budget-your-phone-tracking-app-">Noise Budget</a>, <a href="https://github.com/Minteeq-Ahmed/Android-app_Tesat-1">Android Lab</a> &amp; <a href="https://github.com/Minteeq-Ahmed/my-portfolio-">Portfolio</a></h4>
       <p>Screen-time telemetry, native Kotlin Android experiments, and personal web portfolio showcase.</p>
       <ul>
         <li><b>Stack:</b> TypeScript, Kotlin, Android SDK, HTML5/CSS3.</li>
       </ul>
-      <a href="https://github.com/minteeqahmed-png/Noise-Budget-your-phone-tracking-app-">[NOISE BUDGET →]</a> · <a href="https://github.com/minteeqahmed-png/my-portfolio-">[PORTFOLIO →]</a>
+      <a href="https://github.com/Minteeq-Ahmed/Noise-Budget-your-phone-tracking-app-">[NOISE BUDGET →]</a> · <a href="https://github.com/Minteeq-Ahmed/my-portfolio-">[PORTFOLIO →]</a>
     </td>
   </tr>
 </table>
@@ -147,11 +147,11 @@
 
 <div align="center">
   <img src="./assets/github-stats.svg" height="175" alt="Minteeq's GitHub Stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=minteeqahmed-png&layout=compact&hide_border=true&bg_color=081018&title_color=38bdf8&text_color=cbd5e1" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Minteeq-Ahmed&layout=compact&hide_border=true&bg_color=081018&title_color=38bdf8&text_color=cbd5e1" height="175" alt="Top Languages" />
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=minteeqahmed-png&hide_border=true&background=081018&stroke=16364d&ring=38bdf8&fire=06b6d4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=38bdf8&dates=94a3b8&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Minteeq-Ahmed&hide_border=true&background=081018&stroke=16364d&ring=38bdf8&fire=06b6d4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=38bdf8&sideLabels=38bdf8&dates=94a3b8&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
   <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=minteeqahmed-png&bg_color=081018&color=cbd5e1&line=38bdf8&point=67e8f9&area=true&area_color=0891b2&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Minteeq-Ahmed&bg_color=081018&color=cbd5e1&line=38bdf8&point=67e8f9&area=true&area_color=0891b2&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
 </div>
 
 <br/>
@@ -161,11 +161,11 @@
 
 | Metric / System | Verified Result | Repository |
 | :--- | :--- | :--- |
-| **MCP Token Reduction** | `76,863` → `218` tokens (**99.72%**) across 500 endpoints | [Codemode](https://github.com/minteeqahmed-png/Codemode) |
-| **MCP Security Scan** | AST + live JSON-RPC prober + stdio firewall in **&lt; 1s** | [MCP-Shield](https://github.com/minteeqahmed-png/MCP-Shield-) |
-| **Autonomous CI Loop** | GitHub Actions + Jules triage, PR promotion & **24h** auto-merge | [Codemode](https://github.com/minteeqahmed-png/Codemode) |
-| **Visual Recall & Redaction** | Local screenshot/PDF index + API key masking + Gemini Vision | [ContextOS](https://github.com/minteeqahmed-png/ContextOS) |
-| **Order Spec Auditing** | Cross-checks messages, PDFs & sheets via AMD GPU LLM judges | [SpecGuard AI](https://github.com/minteeqahmed-png/Specguard-ai) |
+| **MCP Token Reduction** | `76,863` → `218` tokens (**99.72%**) across 500 endpoints | [Codemode](https://github.com/Minteeq-Ahmed/Codemode) |
+| **MCP Security Scan** | AST + live JSON-RPC prober + stdio firewall in **&lt; 1s** | [MCP-Shield](https://github.com/Minteeq-Ahmed/MCP-Shield-) |
+| **Autonomous CI Loop** | GitHub Actions + Jules triage, PR promotion & **24h** auto-merge | [Codemode](https://github.com/Minteeq-Ahmed/Codemode) |
+| **Visual Recall & Redaction** | Local screenshot/PDF index + API key masking + Gemini Vision | [ContextOS](https://github.com/Minteeq-Ahmed/ContextOS) |
+| **Order Spec Auditing** | Cross-checks messages, PDFs & sheets via AMD GPU LLM judges | [SpecGuard AI](https://github.com/Minteeq-Ahmed/Specguard-ai) |
 
 <br/>
 
@@ -176,7 +176,7 @@
   <a href="https://www.linkedin.com/in/minteeq-ahmed-805156430"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0891b2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b192c" alt="LinkedIn" /></a>
   <a href="https://x.com/minteeqahmed"><img src="https://img.shields.io/badge/X_/_TWITTER-FOLLOW-0891b2?style=for-the-badge&logo=x&logoColor=white&labelColor=0b192c" alt="X" /></a>
   <a href="mailto:minteeqahmed@gmail.com"><img src="https://img.shields.io/badge/EMAIL-UPLINK-0891b2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b192c" alt="Email" /></a>
-  <a href="https://github.com/minteeqahmed-png/my-portfolio-"><img src="https://img.shields.io/badge/PORTFOLIO-LAUNCH-0891b2?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0b192c" alt="Portfolio" /></a>
+  <a href="https://github.com/Minteeq-Ahmed/my-portfolio-"><img src="https://img.shields.io/badge/PORTFOLIO-LAUNCH-0891b2?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0b192c" alt="Portfolio" /></a>
   <br/><br/>
   <i>"First, solve the problem. Then, write the code." — John Johnson</i>
   <br/><br/>
