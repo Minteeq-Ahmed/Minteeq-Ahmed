@@ -450,80 +450,84 @@ def main() -> int:
         print("Error: GH_TOKEN or GITHUB_TOKEN must be set.", file=sys.stderr)
         return 1
 
-    today = datetime.now(timezone.utc).date()
-    user = fetch_graphql_stats(USERNAME, today)
+    update_svgs = os.environ.get("UPDATE_DIAGNOSTICS_SVGS", "true").lower() != "false"
 
-    days_map: dict[str, int] = {}
-    for key, val in user.items():
-        if key == "lastYear" or key.startswith("y"):
-            for w in val["contributionCalendar"]["weeks"]:
-                for d in w["contributionDays"]:
-                    dt = d["date"]
-                    days_map[dt] = max(days_map.get(dt, 0), d["contributionCount"])
+    if update_svgs:
+        today = datetime.now(timezone.utc).date()
+        user = fetch_graphql_stats(USERNAME, today)
 
-    created = date.fromisoformat(user["createdAt"][:10])
-    sorted_dates = sorted(d for d in days_map if created <= date.fromisoformat(d) <= today)
-    total_all_time = sum(days_map[d] for d in sorted_dates)
+        days_map: dict[str, int] = {}
+        for key, val in user.items():
+            if key == "lastYear" or key.startswith("y"):
+                for w in val["contributionCalendar"]["weeks"]:
+                    for d in w["contributionDays"]:
+                        dt = d["date"]
+                        days_map[dt] = max(days_map.get(dt, 0), d["contributionCount"])
 
-    longest_len = 0
-    longest_start = longest_end = None
-    cur_len = 0
-    cur_start = cur_end = None
+        created = date.fromisoformat(user["createdAt"][:10])
+        sorted_dates = sorted(d for d in days_map if created <= date.fromisoformat(d) <= today)
+        total_all_time = sum(days_map[d] for d in sorted_dates)
 
-    for d_str in sorted_dates:
-        d_obj = date.fromisoformat(d_str)
-        if days_map[d_str] > 0:
-            if cur_len == 0:
-                cur_start = d_obj
-            cur_len += 1
-            cur_end = d_obj
-            if cur_len > longest_len:
-                longest_len = cur_len
-                longest_start = cur_start
-                longest_end = cur_end
-        else:
-            # Allow today (UTC) to still be 0 without resetting yesterday's active streak
-            if d_obj == today and cur_len > 0:
-                continue
-            cur_len = 0
-            cur_start = cur_end = None
+        longest_len = 0
+        longest_start = longest_end = None
+        cur_len = 0
+        cur_start = cur_end = None
 
-    last_31 = [
-        (today - timedelta(days=i), days_map.get((today - timedelta(days=i)).isoformat(), 0))
-        for i in range(30, -1, -1)
-    ]
+        for d_str in sorted_dates:
+            d_obj = date.fromisoformat(d_str)
+            if days_map[d_str] > 0:
+                if cur_len == 0:
+                    cur_start = d_obj
+                cur_len += 1
+                cur_end = d_obj
+                if cur_len > longest_len:
+                    longest_len = cur_len
+                    longest_start = cur_start
+                    longest_end = cur_end
+            else:
+                if d_obj == today and cur_len > 0:
+                    continue
+                cur_len = 0
+                cur_start = cur_end = None
 
-    stars = sum(n["stargazerCount"] for n in user["repositories"]["nodes"])
-    commits_last_year = (
-        user["lastYear"]["totalCommitContributions"]
-        + user["lastYear"]["restrictedContributionsCount"]
-    )
-    prs = user["pullRequests"]["totalCount"]
-    issues = user["issues"]["totalCount"]
-    contrib_to = user["repositoriesContributedTo"]["totalCount"]
+        last_31 = [
+            (today - timedelta(days=i), days_map.get((today - timedelta(days=i)).isoformat(), 0))
+            for i in range(30, -1, -1)
+        ]
 
-    ASSETS.mkdir(parents=True, exist_ok=True)
-    write_stats_svg(stars, commits_last_year, prs, issues, contrib_to)
-    write_streak_svg(
-        total_all_time,
-        created,
-        cur_len,
-        cur_start,
-        cur_end,
-        longest_len,
-        longest_start,
-        longest_end,
-        today,
-    )
-    write_activity_svg(last_31)
+        stars = sum(n["stargazerCount"] for n in user["repositories"]["nodes"])
+        commits_last_year = (
+            user["lastYear"]["totalCommitContributions"]
+            + user["lastYear"]["restrictedContributionsCount"]
+        )
+        prs = user["pullRequests"]["totalCount"]
+        issues = user["issues"]["totalCount"]
+        contrib_to = user["repositoriesContributedTo"]["totalCount"]
+
+        ASSETS.mkdir(parents=True, exist_ok=True)
+        write_stats_svg(stars, commits_last_year, prs, issues, contrib_to)
+        write_streak_svg(
+            total_all_time,
+            created,
+            cur_len,
+            cur_start,
+            cur_end,
+            longest_len,
+            longest_start,
+            longest_end,
+            today,
+        )
+        write_activity_svg(last_31)
+        print(
+            f"Updated diagnostics for {USERNAME}: {total_all_time} total, "
+            f"{cur_len}d streak, {commits_last_year} commits/yr."
+        )
+    else:
+        print("GH_STATS_TOKEN not set; preserving private-synced diagnostic SVGs.")
 
     entries = fetch_signal_log(USERNAME, limit=5)
     update_signal_log_in_readme(entries)
-
-    print(
-        f"Updated diagnostics for {USERNAME}: {total_all_time} total, "
-        f"{cur_len}d streak, {commits_last_year} commits/yr, {len(entries)} signal entries."
-    )
+    print(f"Updated Signal Log with {len(entries)} entries.")
     return 0
 
 

@@ -25,6 +25,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_STATS_TOKEN || github.token }}
           GH_USERNAME: Minteeq-Ahmed
+          UPDATE_DIAGNOSTICS_SVGS: ${{ secrets.GH_STATS_TOKEN != '' }}
         run: python3 scripts/generate_diagnostics.py
 
       - name: Generate Contribution Snake SVG
